@@ -1,0 +1,12 @@
+{
+  "keys": {
+    "d": "bntBTA",
+    "f": "bntBTB",
+    "j": "bntBTC",
+    "k": "bntBTD",
+    "c": "bntFXL",
+    "v": "bntFXR"
+  },
+  "defaultColorBT": "#a1a196",
+  "activeBackground": "white"
+}
